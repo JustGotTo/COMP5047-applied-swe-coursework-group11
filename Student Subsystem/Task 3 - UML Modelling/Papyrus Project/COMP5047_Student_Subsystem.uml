@@ -362,6 +362,7 @@
       <packagedElement xmi:type="uml:Usage" xmi:id="_DpoSkOmlEfG9kZzJUkX1zg" client="_9dMhIOmGEfG9kZzJUkX1zg" supplier="_wM0I0OmJEfG9kZzJUkX1zg"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_ETThsOmlEfG9kZzJUkX1zg" client="_9dMhIOmGEfG9kZzJUkX1zg" supplier="_y2SFcOmJEfG9kZzJUkX1zg"/>
       <packagedElement xmi:type="uml:Usage" xmi:id="_FxPfUOmlEfG9kZzJUkX1zg" client="_9dMhIOmGEfG9kZzJUkX1zg" supplier="_0ROZcOmJEfG9kZzJUkX1zg"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_R01eQOq8EfGkB_w_aW0WjQ" client="_9dMhIOmGEfG9kZzJUkX1zg" supplier="_AaTgkOmJEfG9kZzJUkX1zg"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_FD7B8OmHEfG9kZzJUkX1zg" name="Authentication and Profile Service">
       <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_u--8YOmMEfG9kZzJUkX1zg" client="_FD7B8OmHEfG9kZzJUkX1zg" supplier="_lG9rMOmIEfG9kZzJUkX1zg" contract="_lG9rMOmIEfG9kZzJUkX1zg"/>
@@ -422,7 +423,20 @@
       <packagedElement xmi:type="uml:Usage" xmi:id="_P3TT4OmmEfG9kZzJUkX1zg" client="_Y_DeMOmIEfG9kZzJUkX1zg" supplier="_ZNQpkOmZEfG9kZzJUkX1zg"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_lG9rMOmIEfG9kZzJUkX1zg" name="IAuthenticationProfileAPI"/>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_AaTgkOmJEfG9kZzJUkX1zg" name="IDigitalAccessAPI"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_AaTgkOmJEfG9kZzJUkX1zg" name="IDigitalAccessAPI">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_HQc5MOwfEfG9GpOCRscuJQ" name="requestKey">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_JBc8wOwfEfG9GpOCRscuJQ" name="studentId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_SoZo4OwfEfG9GpOCRscuJQ" name="doorId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_Vf2-MOwfEfG9GpOCRscuJQ" name="" type="_sKpYQOwYEfG9GpOCRscuJQ" direction="return">
+          <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aeQx4OwfEfG9GpOCRscuJQ" name="LiteralInteger1"/>
+          <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aeQx4ewfEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_KmtDIOmJEfG9kZzJUkX1zg" name="IVisitorAPI"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_SNhqkOmJEfG9kZzJUkX1zg" name="ITenancyAPI"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_VU-jsOmJEfG9kZzJUkX1zg" name="IMaintenanceAPI"/>
@@ -483,7 +497,19 @@
         <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_L6a5gOmkEfG9kZzJUkX1zg" client="_HoOrkOmkEfG9kZzJUkX1zg" supplier="_3o0okOmjEfG9kZzJUkX1zg" contract="_3o0okOmjEfG9kZzJUkX1zg"/>
       </packagedElement>
     </packagedElement>
-    <packagedElement xmi:type="uml:Interface" xmi:id="_Ug0TIOmaEfG9kZzJUkX1zg" name="IDigitalKey"/>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_Ug0TIOmaEfG9kZzJUkX1zg" name="IDigitalKey">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_fZk1UOwfEfG9GpOCRscuJQ" name="validateKey">
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_hbRAQOwfEfG9GpOCRscuJQ" name="credential">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_nHXAYOwfEfG9GpOCRscuJQ" name="doorId">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </ownedParameter>
+        <ownedParameter xmi:type="uml:Parameter" xmi:id="_qICjIOwfEfG9GpOCRscuJQ" name="" direction="return">
+          <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </ownedParameter>
+      </ownedOperation>
+    </packagedElement>
     <packagedElement xmi:type="uml:Interface" xmi:id="_o-aYsOmaEfG9kZzJUkX1zg" name="IVisitorPass"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_N9qrAOmhEfG9kZzJUkX1zg" name="ITicketFeed"/>
     <packagedElement xmi:type="uml:Interface" xmi:id="_f-b24OmjEfG9kZzJUkX1zg" name="ISafeCheckIn"/>
@@ -630,4 +656,155 @@
     <node xmi:type="uml:ActivityFinalNode" xmi:id="_OjTzIOj7EfGvBaEJx3WjQQ" name="" incoming="_JhwvYOj8EfGvBaEJx3WjQQ" inPartition="_E-DKEOjwEfGvBaEJx3WjQQ"/>
     <node xmi:type="uml:ActivityFinalNode" xmi:id="_YxAgwOj8EfGvBaEJx3WjQQ" name="" incoming="_boMJQOj8EfGvBaEJx3WjQQ" inPartition="_E-DKEOjwEfGvBaEJx3WjQQ"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_QD-BcOwYEfG9GpOCRscuJQ" name="DigitalAccessControlService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_3FHhwOwYEfG9GpOCRscuJQ" name="permissionRepository" visibility="private" type="_e8oe0OwYEfG9GpOCRscuJQ"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Ya2XYOwZEfG9GpOCRscuJQ" name="credentialManager" visibility="private" type="_h5zakOwYEfG9GpOCRscuJQ"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1tcgAOwfEfG9GpOCRscuJQ" client="_QD-BcOwYEfG9GpOCRscuJQ" supplier="_AaTgkOmJEfG9kZzJUkX1zg" contract="_AaTgkOmJEfG9kZzJUkX1zg"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_23XVcOwfEfG9GpOCRscuJQ" client="_QD-BcOwYEfG9GpOCRscuJQ" supplier="_Ug0TIOmaEfG9kZzJUkX1zg" contract="_Ug0TIOmaEfG9kZzJUkX1zg"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yVdfQOwZEfG9GpOCRscuJQ" name="requestKey">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_GkEGkOwaEfG9GpOCRscuJQ" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_OlfmYOwaEfG9GpOCRscuJQ" name="doorId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_a5w0YOwaEfG9GpOCRscuJQ" name="Parameter1" type="_sKpYQOwYEfG9GpOCRscuJQ" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mpkqcOwaEfG9GpOCRscuJQ" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mpkqcewaEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_16vucOwaEfG9GpOCRscuJQ" name="validateKey">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6lBFMOwaEfG9GpOCRscuJQ" name="credential">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="__eXZwOwaEfG9GpOCRscuJQ" name="doorId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_C9PUYOwbEfG9GpOCRscuJQ" name="" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_e8oe0OwYEfG9GpOCRscuJQ" name="AccessPermissionRepository">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_POx-gOwbEfG9GpOCRscuJQ" name="findPermission">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_SIyRgOwbEfG9GpOCRscuJQ" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_XV7EwOwbEfG9GpOCRscuJQ" name="doorId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_crrogOwbEfG9GpOCRscuJQ" name="" type="_jERCkOwYEfG9GpOCRscuJQ" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_mD3f4OwbEfG9GpOCRscuJQ" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_mD3f4ewbEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_h5zakOwYEfG9GpOCRscuJQ" name="CredentialManager">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Hd3VAOwdEfG9GpOCRscuJQ" name="credentialRepository" visibility="private" type="_k14KIOwYEfG9GpOCRscuJQ"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_OmfkkOwdEfG9GpOCRscuJQ" name="generateCredential">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_TN4mcOwdEfG9GpOCRscuJQ" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Wgb8UOwdEfG9GpOCRscuJQ" name="doorId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Zm7MIOwdEfG9GpOCRscuJQ" name="" type="_sKpYQOwYEfG9GpOCRscuJQ" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ejqL4OwdEfG9GpOCRscuJQ" name="findValidCredential">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_htZkAOwdEfG9GpOCRscuJQ" name="credential">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_lRadUOwdEfG9GpOCRscuJQ" name="doorId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_pYfAYOwdEfG9GpOCRscuJQ" name="" type="_sKpYQOwYEfG9GpOCRscuJQ" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_tNbRoOwdEfG9GpOCRscuJQ" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_tNb4sOwdEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_jERCkOwYEfG9GpOCRscuJQ" name="AccessPermission">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_W1bKUOwcEfG9GpOCRscuJQ" name="StudentId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_j-X9kOwcEfG9GpOCRscuJQ" name="doorId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_peiagOwcEfG9GpOCRscuJQ" name="active" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zJUdwOwcEfG9GpOCRscuJQ" name="validUntil" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_4OQXQOwcEfG9GpOCRscuJQ" name="allowsAccess">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6iSPYOwcEfG9GpOCRscuJQ" name="now">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_-DHR0OwcEfG9GpOCRscuJQ" name="" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_k14KIOwYEfG9GpOCRscuJQ" name="CredentialRepository">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_xgWfYOwdEfG9GpOCRscuJQ" name="save">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_1iZ_kOwdEfG9GpOCRscuJQ" name="credential" type="_sKpYQOwYEfG9GpOCRscuJQ">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_-czuwOwdEfG9GpOCRscuJQ" name="LiteralInteger1" value="1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_-c0V0OwdEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="__t140OwdEfG9GpOCRscuJQ" name="findByToken">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_C1TZAOweEfG9GpOCRscuJQ" name="token">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_FbYDYOweEfG9GpOCRscuJQ" name="" type="_sKpYQOwYEfG9GpOCRscuJQ" direction="return">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_KHo-MOweEfG9GpOCRscuJQ" name="LiteralInteger1"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_KHsBgOweEfG9GpOCRscuJQ" name="LiteralUnlimitedNatural1" value="1"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_sKpYQOwYEfG9GpOCRscuJQ" name="DigitalCredential">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_PIj6YOweEfG9GpOCRscuJQ" name="token" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_SptF4OweEfG9GpOCRscuJQ" name="studentId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_XwPh4OweEfG9GpOCRscuJQ" name="doorId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_b8cckOweEfG9GpOCRscuJQ" name="expiresAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_golbkOweEfG9GpOCRscuJQ" name="isExpired">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_p9sJwOweEfG9GpOCRscuJQ" name="now">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_tIqQ8OweEfG9GpOCRscuJQ" name="" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_85WtEOwfEfG9GpOCRscuJQ" memberEnd="_85YiQOwfEfG9GpOCRscuJQ _85ZJUOwfEfG9GpOCRscuJQ" navigableOwnedEnd="_85YiQOwfEfG9GpOCRscuJQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_85X7MOwfEfG9GpOCRscuJQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_85X7MewfEfG9GpOCRscuJQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_85YiQOwfEfG9GpOCRscuJQ" name="accesspermissionrepository" type="_e8oe0OwYEfG9GpOCRscuJQ" association="_85WtEOwfEfG9GpOCRscuJQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_85ZJUOwfEfG9GpOCRscuJQ" name="digitalaccesscontrolservice" type="_QD-BcOwYEfG9GpOCRscuJQ" association="_85WtEOwfEfG9GpOCRscuJQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_-JdDAOwfEfG9GpOCRscuJQ" memberEnd="_-JeRIuwfEfG9GpOCRscuJQ _-Je4MOwfEfG9GpOCRscuJQ" navigableOwnedEnd="_-JeRIuwfEfG9GpOCRscuJQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-JeRIOwfEfG9GpOCRscuJQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_-JeRIewfEfG9GpOCRscuJQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-JeRIuwfEfG9GpOCRscuJQ" name="credentialmanager" type="_h5zakOwYEfG9GpOCRscuJQ" association="_-JdDAOwfEfG9GpOCRscuJQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-Je4MOwfEfG9GpOCRscuJQ" name="digitalaccesscontrolservice" type="_QD-BcOwYEfG9GpOCRscuJQ" association="_-JdDAOwfEfG9GpOCRscuJQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_BYdVoOwgEfG9GpOCRscuJQ" memberEnd="_BYdVo-wgEfG9GpOCRscuJQ _BYdVpOwgEfG9GpOCRscuJQ" navigableOwnedEnd="_BYdVo-wgEfG9GpOCRscuJQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_BYdVoewgEfG9GpOCRscuJQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_BYdVouwgEfG9GpOCRscuJQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_BYdVo-wgEfG9GpOCRscuJQ" name="credentialrepository" type="_k14KIOwYEfG9GpOCRscuJQ" association="_BYdVoOwgEfG9GpOCRscuJQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_BYdVpOwgEfG9GpOCRscuJQ" name="credentialmanager" type="_h5zakOwYEfG9GpOCRscuJQ" association="_BYdVoOwgEfG9GpOCRscuJQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_IolUUOwgEfG9GpOCRscuJQ" client="_e8oe0OwYEfG9GpOCRscuJQ" supplier="_jERCkOwYEfG9GpOCRscuJQ"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_Kzd3gOwgEfG9GpOCRscuJQ" client="_k14KIOwYEfG9GpOCRscuJQ" supplier="_sKpYQOwYEfG9GpOCRscuJQ"/>
 </uml:Model>
