@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_OiteQMWxEfG-dqsfripPtw" name="PracticalExercises">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_Okfm8MWxEfG-dqsfripPtw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_0eR2kMWxEfG-dqsfripPtw" name="UniDorm Platform Operator"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_CaRAkMXDEfG-dqsfripPtw" name="UniDorm Platform Operator"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_cMUpYMXDEfG-dqsfripPtw" name="Component8" useCase="_2vVAQMW-EfG-dqsfripPtw _5Gj9YMW-EfG-dqsfripPtw _VycLoMXCEfG-dqsfripPtw _B_R4QMXEEfG-dqsfripPtw _5dJIwMZrEfGFgOkWlli2ow _AmX_0MZtEfGFgOkWlli2ow _GjNxsMZtEfGFgOkWlli2ow _7-xIQMZ8EfGFgOkWlli2ow _NL4UgMZ9EfGFgOkWlli2ow _7ABWIMZ-EfGFgOkWlli2ow _dKsPsMZ_EfGFgOkWlli2ow _q_9WYMZ_EfGFgOkWlli2ow _LCAWkMaAEfGFgOkWlli2ow _UXgQ4MaBEfGFgOkWlli2ow _cc2nYMaBEfGFgOkWlli2ow _nv8FMMaBEfGFgOkWlli2ow _rKL-gMaBEfGFgOkWlli2ow _0EuQkMaBEfGFgOkWlli2ow _Bz9nwMaCEfGFgOkWlli2ow">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_0C3aAMW-EfG-dqsfripPtw" name="Manage University Tenants ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_UL9aIMZ_EfGFgOkWlli2ow" name="ExtensionPoint3"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_VfXiwMZ_EfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_WEXtQcZ_EfGFgOkWlli2ow" name="ExtensionPoint3"/>
+      <include xmi:type="uml:Include" xmi:id="_j3Fu4MaCEfGFgOkWlli2ow" addition="_cc2nYMaBEfGFgOkWlli2ow"/>
+      <include xmi:type="uml:Include" xmi:id="_lHiqIMaCEfGFgOkWlli2ow" addition="_B_R4QMXEEfG-dqsfripPtw"/>
+      <include xmi:type="uml:Include" xmi:id="_lrqD0MaCEfGFgOkWlli2ow" addition="_LCAWkMaAEfGFgOkWlli2ow"/>
+      <include xmi:type="uml:Include" xmi:id="_mu0xAMaCEfGFgOkWlli2ow" addition="_NL4UgMZ9EfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_2vVAQMW-EfG-dqsfripPtw" name="Deploy New Version of Platform" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_G4VWAMaBEfGFgOkWlli2ow" extendedCase="_7ABWIMZ-EfGFgOkWlli2ow" extensionLocation="_G4V9EMaBEfGFgOkWlli2ow"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_pgj1oMZ-EfGFgOkWlli2ow" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5Gj9YMW-EfG-dqsfripPtw" name="Manage Platform Security" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <include xmi:type="uml:Include" xmi:id="_a2a1EMaBEfGFgOkWlli2ow" addition="_UXgQ4MaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VycLoMXCEfG-dqsfripPtw" name="Monitor Platform Health" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_f__B0cZ_EfGFgOkWlli2ow" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_uQrgQMZ_EfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <include xmi:type="uml:Include" xmi:id="_hd9w0MaBEfGFgOkWlli2ow" addition="_q_9WYMZ_EfGFgOkWlli2ow"/>
+      <include xmi:type="uml:Include" xmi:id="_tye2cMaBEfGFgOkWlli2ow" addition="_rKL-gMaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_B_R4QMXEEfG-dqsfripPtw" name="Add University Tenant" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_CE68QMZ_EfGFgOkWlli2ow" name="ExtensionPoint1"/>
+      <include xmi:type="uml:Include" xmi:id="_D7PdUMaCEfGFgOkWlli2ow" addition="_Bz9nwMaCEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5dJIwMZrEfGFgOkWlli2ow" name="" subject="_cMUpYMXDEfG-dqsfripPtw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_AmX_0MZtEfGFgOkWlli2ow" name="Configure Platform Services" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_Odtd4MZ_EfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_Pz1jUMZ_EfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_Q-upIcZ_EfGFgOkWlli2ow" name="ExtensionPoint3"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_6gfFAMZ_EfGFgOkWlli2ow" name="ExtensionPoint4"/>
+      <include xmi:type="uml:Include" xmi:id="_BVCskMaBEfGFgOkWlli2ow" addition="_7ABWIMZ-EfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_GjNxsMZtEfGFgOkWlli2ow" name="Manage Subscriptions" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <include xmi:type="uml:Include" xmi:id="_3NCFUMaBEfGFgOkWlli2ow" addition="_0EuQkMaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_7-xIQMZ8EfGFgOkWlli2ow" name="Back-up the previous version" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_Hns9cMaBEfGFgOkWlli2ow" extendedCase="_7ABWIMZ-EfGFgOkWlli2ow" extensionLocation="_HntkgMaBEfGFgOkWlli2ow"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_zqFDUMZ-EfGFgOkWlli2ow" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NL4UgMZ9EfGFgOkWlli2ow" name="Remove Tenant" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_aE15EMZ_EfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_JTY4oMaAEfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_RaqhwcaAEfGFgOkWlli2ow" name="ExtensionPoint3"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_7ABWIMZ-EfGFgOkWlli2ow" name="Access Logs" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_Drip4MaBEfGFgOkWlli2ow" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_EK3DIMaBEfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_G4V9EMaBEfGFgOkWlli2ow" name="ExtensionPoint3"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_HntkgMaBEfGFgOkWlli2ow" name="ExtensionPoint4"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_dKsPsMZ_EfGFgOkWlli2ow" name="Check Servers Throughput" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_xyHUwMaBEfGFgOkWlli2ow" extendedCase="_rKL-gMaBEfGFgOkWlli2ow" extensionLocation="_xyH70MaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_q_9WYMZ_EfGFgOkWlli2ow" name="Check User Connectivity" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_mCnAsMaBEfGFgOkWlli2ow" extendedCase="_cc2nYMaBEfGFgOkWlli2ow" extensionLocation="_mCnnwMaBEfGFgOkWlli2ow"/>
+      <extend xmi:type="uml:Extend" xmi:id="_vqF4UMaBEfGFgOkWlli2ow" extendedCase="_rKL-gMaBEfGFgOkWlli2ow" extensionLocation="_vqF4UcaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_LCAWkMaAEfGFgOkWlli2ow" name="View Tenant" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_2r-msMaBEfGFgOkWlli2ow" extendedCase="_0EuQkMaBEfGFgOkWlli2ow" extensionLocation="_2r_NwMaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_UXgQ4MaBEfGFgOkWlli2ow" name="Check Data Separation Between Tenants" subject="_cMUpYMXDEfG-dqsfripPtw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cc2nYMaBEfGFgOkWlli2ow" name="Select Tenant" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_mCnnwMaBEfGFgOkWlli2ow" name="ExtensionPoint2"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_nv8FMMaBEfGFgOkWlli2ow" name="Select Connected Server" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extend xmi:type="uml:Extend" xmi:id="_un9s8MaBEfGFgOkWlli2ow" extendedCase="_rKL-gMaBEfGFgOkWlli2ow" extensionLocation="_un-UAMaBEfGFgOkWlli2ow"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_rKL-gMaBEfGFgOkWlli2ow" name="View List of Active Servers" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_un-UAMaBEfGFgOkWlli2ow" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_vqF4UcaBEfGFgOkWlli2ow" name="ExtensionPoint2"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_xyH70MaBEfGFgOkWlli2ow" name="ExtensionPoint3"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_0EuQkMaBEfGFgOkWlli2ow" name="View Tenant's subscription status" subject="_cMUpYMXDEfG-dqsfripPtw">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_2r_NwMaBEfGFgOkWlli2ow" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Bz9nwMaCEfGFgOkWlli2ow" name="Validate Tenant Details" subject="_cMUpYMXDEfG-dqsfripPtw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_SuEAIMZ8EfGFgOkWlli2ow" memberEnd="_SuHDcMZ8EfGFgOkWlli2ow _SuHqgMZ8EfGFgOkWlli2ow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_SuGcYMZ8EfGFgOkWlli2ow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_SuGcYcZ8EfGFgOkWlli2ow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_SuHDcMZ8EfGFgOkWlli2ow" name="unidorm platform operator" type="_0eR2kMWxEfG-dqsfripPtw" association="_SuEAIMZ8EfGFgOkWlli2ow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_SuHqgMZ8EfGFgOkWlli2ow" name="manage platform security" type="_5Gj9YMW-EfG-dqsfripPtw" association="_SuEAIMZ8EfGFgOkWlli2ow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_TXbGMMZ8EfGFgOkWlli2ow" memberEnd="_TXcUUsZ8EfGFgOkWlli2ow _TXcUU8Z8EfGFgOkWlli2ow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_TXcUUMZ8EfGFgOkWlli2ow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_TXcUUcZ8EfGFgOkWlli2ow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_TXcUUsZ8EfGFgOkWlli2ow" name="monitor platform health" type="_VycLoMXCEfG-dqsfripPtw" association="_TXbGMMZ8EfGFgOkWlli2ow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_TXcUU8Z8EfGFgOkWlli2ow" name="unidorm platform operator" type="_0eR2kMWxEfG-dqsfripPtw" association="_TXbGMMZ8EfGFgOkWlli2ow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_TyZK8MZ8EfGFgOkWlli2ow" memberEnd="_TyZK88Z8EfGFgOkWlli2ow _TyZK9MZ8EfGFgOkWlli2ow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_TyZK8cZ8EfGFgOkWlli2ow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_TyZK8sZ8EfGFgOkWlli2ow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_TyZK88Z8EfGFgOkWlli2ow" name="manage university tenants " type="_0C3aAMW-EfG-dqsfripPtw" association="_TyZK8MZ8EfGFgOkWlli2ow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_TyZK9MZ8EfGFgOkWlli2ow" name="unidorm platform operator" type="_0eR2kMWxEfG-dqsfripPtw" association="_TyZK8MZ8EfGFgOkWlli2ow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_UNcvQMZ8EfGFgOkWlli2ow" memberEnd="_UNdWUsZ8EfGFgOkWlli2ow _UNdWU8Z8EfGFgOkWlli2ow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UNdWUMZ8EfGFgOkWlli2ow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UNdWUcZ8EfGFgOkWlli2ow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UNdWUsZ8EfGFgOkWlli2ow" name="manage " type="_GjNxsMZtEfGFgOkWlli2ow" association="_UNcvQMZ8EfGFgOkWlli2ow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UNdWU8Z8EfGFgOkWlli2ow" name="unidorm platform operator" type="_0eR2kMWxEfG-dqsfripPtw" association="_UNcvQMZ8EfGFgOkWlli2ow"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_UrpuMMZ8EfGFgOkWlli2ow" memberEnd="_UrqVQsZ8EfGFgOkWlli2ow _UrqVQ8Z8EfGFgOkWlli2ow">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UrqVQMZ8EfGFgOkWlli2ow" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UrqVQcZ8EfGFgOkWlli2ow" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UrqVQsZ8EfGFgOkWlli2ow" name="configure platform services" type="_AmX_0MZtEfGFgOkWlli2ow" association="_UrpuMMZ8EfGFgOkWlli2ow"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_UrqVQ8Z8EfGFgOkWlli2ow" name="unidorm platform operator" type="_0eR2kMWxEfG-dqsfripPtw" association="_UrpuMMZ8EfGFgOkWlli2ow"/>
+  </packagedElement>
+</uml:Model>
